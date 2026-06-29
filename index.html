@@ -2,7 +2,6 @@
 <html>
 <head>
 <meta charset="UTF-8">
-<!-- Importing a bold, cinematic font from Google Fonts -->
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&display=swap" rel="stylesheet">
 
 <style>
@@ -20,43 +19,40 @@ body {
 .container {
     width: 100%;
     text-align: center;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    flex-grow: 1;
+    padding-top: 20px; /* Adjusted to keep height compact */
 }
 
 .clock {
-    font-size: 60px; /* Reduced the time size here */
-    font-weight: 900; /* Extra bold */
+    font-size: 40px; /* Reduced for compact display */
+    font-weight: 900;
     color: #ffffff;
-    text-shadow: 0 0 20px rgba(255, 255, 255, 0.3), 0 5px 15px rgba(0, 0, 0, 0.9); /* Cinematic glow */
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.3), 0 5px 15px rgba(0, 0, 0, 0.9);
     letter-spacing: 4px;
-    margin-bottom: 10px;
+    margin-bottom: 5px;
 }
 
 .date {
-    font-size: 18px;
+    font-size: 14px;
     font-weight: 700;
     color: #8c8c8c;
-    letter-spacing: 12px; /* Wide cinematic spacing */
+    letter-spacing: 8px;
     text-transform: uppercase;
     text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
 }
 
 .ticker {
     width: 100%;
-    background: linear-gradient(90deg, #0a0a0a, #8b0000, #0a0a0a); /* Dramatic red gradient */
+    background: linear-gradient(90deg, #0a0a0a, #8b0000, #0a0a0a);
     color: #ffffff;
-    padding: 16px 0;
-    font-size: 24px;
+    padding: 12px 0;
+    font-size: 20px;
     font-weight: 900;
     overflow: hidden;
     white-space: nowrap;
     box-sizing: border-box;
     border-top: 2px solid #ff3333;
-    box-shadow: 0 -10px 30px rgba(139, 0, 0, 0.5); /* Glow effect above the ticker */
-    margin-bottom: 20px;
+    box-shadow: 0 -10px 30px rgba(139, 0, 0, 0.5);
+    margin-bottom: 10px;
 }
 
 .ticker span {
@@ -82,7 +78,8 @@ body {
 
 <div class="ticker">
     <span>
-       This report will be updated every two hours at **08:00 AM, 10:00 AM, 12:00 PM, 02:00 PM, 04:00 PM, and 06:00 PM**. Kindly refer to the latest update during these scheduled times.   
+        **Note:** This report will be updated every two hours at **08:00 AM, 10:00 AM, 12:00 PM, 02:00 PM, 04:00 PM, and 06:00 PM**. Kindly refer to the latest version of the report during these scheduled update times.
+ 
     </span>
 </div>
 
@@ -116,3 +113,5 @@ function startClock() {
 
 </body>
 </html>
+
+
